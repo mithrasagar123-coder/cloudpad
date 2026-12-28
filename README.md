@@ -1,6 +1,6 @@
 # Cloudpad
 
-Beautiful cloud shapes macropad.
+Beautiful cloud shaped macropad.
 
 ## Schematic
 
